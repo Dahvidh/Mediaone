@@ -72,7 +72,7 @@ const SERVICES = [
 
 const TEAM = [
   { slug: "abayomi-ayannusi-founder", name: "Abayomi Ayannusi", role: "Founder & CEO / Lead Media Director / Lead Audio Visual Mixer", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1794584720/0_cb30hy.jpg", bio: "Leads the direction and overall development of Media One Productions." },
-  { slug: "chibuzor-okereke", name: "Olatunde Adeniji", role: " Operations Manager/ Technical Director", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1737271087/samples/people/smiling-man.jpg", bio: "Leads the logistics and supply coordination that supports production operations." },
+  { slug: "olatunde-adeniji", name: "Olatunde Adeniji", role: " Operations Manager/ Technical Director", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1795683645/a06b34c9-48a4-44fb-a6a0-eddb18c30d7c_gmwigj.jpg", bio: "Leads the logistics and supply coordination that supports production operations." },
   { slug: "d-o-nnamdi", name: "David Nnamdi", role: "Lead Sports Videographer/Audio Visual Mixer", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1794584911/0_swkxuh.jpg", bio: "Leads camera operation and visual coverage during productions." },
   { slug: "chibuike-okereke", name: "Chibuzor Okereke", role: "Sports Videographer/Audio Visual Mixer", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1794669918/mail.google_nlq6ed.jpg", bio: "Supports production through camera operation and on-location coverage." },
   { slug: "timilehin-dosunmu", name: "Timilehin Oluwajoba Daniels", role: "Sports Videographer/Audio Visual Mixer", image: "https://res.cloudinary.com/dgqcoefvx/image/upload/v1794583561/0_z8hdcw.png", bio: "Supports camera coverage and the capture of live production moments." },
